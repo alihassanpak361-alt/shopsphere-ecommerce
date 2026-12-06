@@ -1,0 +1,39 @@
+/* ============================================================
+   MY ORDERS - order rows, status pills, link buttons
+   ============================================================ */
+
+/* Order row: icon, details, status (adds to .item). */
+.ord {
+  grid-template-columns: 60px 1fr auto;
+}
+
+/* Status pill (default look = Pending). */
+.pill {
+  padding: 3px 12px;
+  border-radius: 99px;
+  font-size: .78rem;
+  font-weight: 700;
+  background: #fdeccb;
+  color: #8a5a00;
+}
+
+/* Green pill for Delivered. */
+.pill.delivered {
+  background: #d6f3e1;
+  color: #14663a;
+}
+
+/* Blue pill for Shipped. */
+.pill.shipped {
+  background: #dbe7fd;
+  color: #1c4fa8;
+}
+
+/* Button that looks like a text link. */
+.link {
+  background: none;
+  border: 0;
+  color: var(--gold);
+  font-weight: 600;
+  padding: 4px 0;
+}

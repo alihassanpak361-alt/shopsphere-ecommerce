@@ -1,0 +1,49 @@
+/* ============================================================
+   ORDER CONFIRMATION PAGE - green tick and order details
+   ============================================================ */
+
+/* Confirmation box. */
+.conf {
+  text-align: center;
+  max-width: 560px;
+  margin: 30px auto;
+  padding: 34px 20px;
+}
+
+/* Green circle with a tick. */
+.tick {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  background: var(--ok);
+  color: #fff;
+  font-size: 2.4rem;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 14px;
+}
+
+/* Confirmation title. */
+.conf h1 {
+  font-size: 1.9rem;
+  margin-bottom: 6px;
+}
+
+/* Button spacing in the confirmation box. */
+.conf .btn {
+  margin: 14px 0;
+}
+
+/* Order details area. */
+.det {
+  text-align: left;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
+}
+
+/* One line inside the order details. */
+.det .r {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+}

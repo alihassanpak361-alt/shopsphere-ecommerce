@@ -1,0 +1,126 @@
+/* ============================================================
+   ADMIN PANEL - login page, sidebar, tables, search box
+   ============================================================ */
+
+/* Admin login page: centered on the screen. */
+.alogin {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+}
+
+/* Login box size. */
+.alogin .panel {
+  width: 100%;
+  max-width: 400px;
+  padding: 26px;
+}
+
+/* Admin layout. One column on phones. */
+.adm {
+  display: grid;
+  min-height: 100vh;
+}
+
+/* On wider screens: sidebar (230px) on the left. */
+@media (min-width: 860px) {
+  .adm {
+    grid-template-columns: 230px 1fr;
+  }
+}
+
+/* Admin sidebar. A row on phones. */
+.aside {
+  background: var(--dark);
+  color: #f4eddc;
+  padding: 18px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+/* On wider screens the admin sidebar becomes a fixed column. */
+@media (min-width: 860px) {
+  .aside {
+    flex-direction: column;
+    align-items: stretch;
+    align-content: start;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+}
+
+/* Admin logo takes a full line. */
+.aside .logo {
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+/* Admin sidebar links. */
+.aside a {
+  padding: 9px 12px;
+  border-radius: 8px;
+}
+
+/* Active or hovered admin link. */
+.aside a.on,
+.aside a:hover {
+  background: #2b2315;
+}
+
+/* Admin main content area. */
+.amain {
+  padding: 20px;
+  min-width: 0;
+}
+
+/* Wrapper that lets wide tables scroll sideways. */
+.tw {
+  overflow-x: auto;
+}
+
+/* Table base. */
+.tbl {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: .92rem;
+}
+
+/* Table header cells. */
+.tbl th {
+  text-align: left;
+  color: var(--mute);
+  font-weight: 600;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+/* Table body cells. */
+.tbl td {
+  padding: 10px;
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+/* Admin product search box. */
+.asearch {
+  width: 100%;
+  max-width: 360px;
+  padding: 10px 12px;
+  margin: 12px 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+}
+
+/* Red pill for 'Out of stock'. */
+.pill.out {
+  background: #fbd9d4;
+  color: #a3281b;
+}

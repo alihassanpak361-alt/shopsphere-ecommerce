@@ -1,0 +1,86 @@
+/* ============================================================
+   PANELS AND FORMS - white boxes, input fields, option rows, messages
+   ============================================================ */
+
+/* White box used for forms and information. */
+.panel {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 14px;
+}
+
+/* Heading inside a panel. */
+.panel h3 {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  margin-bottom: 10px;
+}
+
+/* Two fields side by side (one under the other on phones). */
+.grid2 {
+  display: grid;
+  gap: 12px;
+}
+
+/* From 600px the two fields sit side by side. */
+@media (min-width: 600px) {
+  .grid2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Label that wraps a form field. */
+.fld {
+  display: block;
+  font-size: .88rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+/* Text input inside a field. */
+.fld input {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--ink);
+  font: inherit;
+}
+
+/* Option row (delivery method). */
+.opt {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 8px;
+}
+
+/* Text takes the free space in an option row. */
+.opt span {
+  flex: 1;
+}
+
+/* Selected option: gold border and light gold background. */
+.opt.on {
+  border-color: var(--gold2);
+  background: #d9a52114;
+}
+
+/* Small gray note text. */
+.note {
+  color: var(--mute);
+  font-size: .88rem;
+}
+
+/* Red error message. */
+.err {
+  color: #c0392b;
+  font-weight: 600;
+}

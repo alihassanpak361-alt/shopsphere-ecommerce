@@ -1,0 +1,74 @@
+/* ============================================================
+   PRODUCT CARD - the small product box shown in lists
+   ============================================================ */
+
+/* Product card box. */
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Picture area (emoji) at the top of the card. */
+.card .img {
+  font-size: 4rem;
+  text-align: center;
+  padding: 22px 0;
+  background: linear-gradient(160deg, #f3e9cf, #fbf6e8);
+  color: #000;
+}
+
+/* Dark mode: darker background for the picture area. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .card .img {
+    background: linear-gradient(160deg, #2c2312, #1a1409);
+  }
+}
+
+/* Text area of the card (name, price, button). */
+.card .body {
+  padding: 12px 14px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+/* Product name in the card. */
+.card h3 {
+  font-size: 1rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+}
+
+/* Current price (bold). */
+.price {
+  font-weight: 800;
+  font-size: 1.05rem;
+}
+
+/* Old price (crossed out). */
+.old {
+  color: var(--mute);
+  text-decoration: line-through;
+  font-weight: 400;
+  font-size: .85rem;
+  margin-left: 6px;
+}
+
+/* Gold star rating. */
+.stars {
+  color: var(--gold2);
+  font-size: .85rem;
+  letter-spacing: 1px;
+}
+
+/* Add to cart button sits at the bottom of the card. */
+.card .btn {
+  margin-top: auto;
+  padding: 8px 12px;
+  font-size: .88rem;
+}

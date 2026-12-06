@@ -1,0 +1,34 @@
+/* ============================================================
+   COMMON - empty message, toast popup, footer
+   ============================================================ */
+
+/* Message shown when a list is empty. */
+.empty {
+  text-align: center;
+  padding: 60px 10px;
+  color: var(--mute);
+}
+
+/* Small black popup at the bottom of the screen. */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  transform: translateX(-50%);
+  background: var(--dark);
+  color: #fff;
+  padding: 11px 18px;
+  border-radius: 10px;
+  z-index: 50;
+  font-weight: 600;
+}
+
+/* Page footer. */
+footer {
+  background: var(--dark);
+  color: #a79c86;
+  padding: 26px 0;
+  margin-top: 40px;
+  text-align: center;
+  font-size: .9rem;
+}

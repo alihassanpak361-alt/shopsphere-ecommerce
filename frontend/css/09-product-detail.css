@@ -1,0 +1,88 @@
+/* ============================================================
+   PRODUCT DETAIL PAGE - big image, thumbnails, colors, badge
+   ============================================================ */
+
+/* Product detail layout. One column on phones. */
+.pd {
+  display: grid;
+  gap: 28px;
+  margin: 12px 0 28px;
+}
+
+/* On wider screens: image on the left, details on the right. */
+@media (min-width: 800px) {
+  .pd {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Big product picture. */
+.gal .main {
+  font-size: 11rem;
+  text-align: center;
+  border-radius: 18px;
+  padding: 34px 0;
+  background: linear-gradient(160deg, #f3e9cf, #fbf6e8);
+  color: #000;
+}
+
+/* Dark mode: darker background for the big picture. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .gal .main {
+    background: linear-gradient(160deg, #2c2312, #1a1409);
+  }
+}
+
+/* Row of small thumbnails under the big picture. */
+.thumbs {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* One thumbnail button. */
+.thumbs button {
+  width: 62px;
+  height: 62px;
+  border-radius: 10px;
+  border: 2px solid var(--line);
+  background: var(--card);
+  font-size: 1.8rem;
+}
+
+/* Selected thumbnail gets a gold border. */
+.thumbs button.on {
+  border-color: var(--gold2);
+}
+
+/* Discount badge (e.g. 10% OFF). */
+.badge {
+  background: #fdeccb;
+  color: #8a5a00;
+  font-weight: 700;
+  font-size: .78rem;
+  padding: 2px 8px;
+  border-radius: 99px;
+  margin-left: 8px;
+}
+
+/* Row of color circles. */
+.sw {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* One color circle. */
+.sw button {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: 2px solid var(--line);
+}
+
+/* Selected color circle gets a gold ring. */
+.sw button.on {
+  outline: 3px solid var(--gold2);
+  outline-offset: 2px;
+}

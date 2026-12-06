@@ -1,0 +1,84 @@
+/* ============================================================
+   HEADER - top bar: logo, search box, menu links, cart button
+   ============================================================ */
+
+/* Dark top bar that stays at the top while scrolling. */
+header {
+  position: sticky;
+  top: 0;
+  background: var(--dark);
+  color: #f4eddc;
+  z-index: 20;
+}
+
+/* The row inside the header. */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  flex-wrap: wrap;
+}
+
+/* Shop name (ShopSphere) in gold. */
+.logo {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--gold2);
+}
+
+/* Search form takes the free space in the header. */
+.search {
+  flex: 1;
+  min-width: 160px;
+  display: flex;
+}
+
+/* Search text box. */
+.search input {
+  flex: 1;
+  padding: 9px 12px;
+  border: 0;
+  border-radius: 8px 0 0 8px;
+  font: inherit;
+  min-width: 0;
+}
+
+/* Search button (magnifier). */
+.search button {
+  border: 0;
+  background: var(--gold2);
+  padding: 0 14px;
+  border-radius: 0 8px 8px 0;
+}
+
+/* Group of menu links. */
+.navlinks {
+  display: flex;
+  gap: 6px;
+}
+
+/* Menu links and cart button share the same size and shape. */
+.navlinks a,
+.cartbtn {
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: .92rem;
+  background: transparent;
+  color: inherit;
+  border: 0;
+}
+
+/* Active or hovered menu link gets a darker background. */
+.navlinks a.on,
+.navlinks a:hover {
+  background: #2b2315;
+}
+
+/* Gold cart button. */
+.cartbtn {
+  background: var(--gold);
+  font-weight: 700;
+  position: relative;
+}

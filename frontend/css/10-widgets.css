@@ -1,0 +1,53 @@
+/* ============================================================
+   SMALL WIDGETS - quantity box and tabs (used on many pages)
+   ============================================================ */
+
+/* Quantity box (- 1 +). */
+.qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* The minus and plus buttons. */
+.qty button {
+  border: 0;
+  background: var(--card);
+  color: var(--ink);
+  width: 34px;
+  height: 34px;
+  font-size: 1.1rem;
+}
+
+/* The number between the buttons. */
+.qty span {
+  min-width: 34px;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Tab bar (Description / Reviews / Shipping). */
+.tabs {
+  display: flex;
+  gap: 6px;
+  border-bottom: 1px solid var(--line);
+  margin-top: 20px;
+}
+
+/* One tab button. */
+.tabs button {
+  border: 0;
+  background: none;
+  color: var(--mute);
+  padding: 10px 14px;
+  font-weight: 600;
+  border-bottom: 3px solid transparent;
+}
+
+/* Active tab: darker text and gold line below. */
+.tabs button.on {
+  color: var(--ink);
+  border-color: var(--gold2);
+}

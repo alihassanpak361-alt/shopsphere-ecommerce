@@ -1,0 +1,61 @@
+/* ============================================================
+   CART PAGE - cart items and order summary
+   ============================================================ */
+
+/* Cart page layout. One column on phones. */
+.cart {
+  display: grid;
+  gap: 22px;
+  margin: 22px 0;
+}
+
+/* On wider screens: items on the left, summary (340px) on the right. */
+@media (min-width: 860px) {
+  .cart {
+    grid-template-columns: 1fr 340px;
+  }
+}
+
+/* One cart row: icon, name/price, quantity. */
+.item {
+  display: grid;
+  grid-template-columns: 70px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+/* Big emoji icon in the cart row. */
+.item .ic {
+  font-size: 2.6rem;
+  text-align: center;
+}
+
+/* Order summary box. */
+.sum {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px;
+  align-self: start;
+}
+
+/* One line in the summary (name on the left, amount on the right). */
+.sum .r {
+  display: flex;
+  justify-content: space-between;
+  padding: 6px 0;
+}
+
+/* Total line: bold with a line above. */
+.sum .t {
+  border-top: 1px solid var(--line);
+  margin-top: 6px;
+  padding-top: 10px;
+  font-weight: 800;
+  font-size: 1.15rem;
+}

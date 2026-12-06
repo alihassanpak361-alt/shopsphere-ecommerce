@@ -1,0 +1,113 @@
+/* ============================================================
+   HOME PAGE - hero banner, perks, section titles, category tiles
+   ============================================================ */
+
+/* Big banner on the home page. */
+.hero {
+  background: radial-gradient(900px 300px at 80% 40%, #3a2c10, #17130c);
+  color: #f4eddc;
+  border-radius: 18px;
+  margin: 20px 0;
+  padding: 44px 28px;
+  display: grid;
+  gap: 20px;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* On wider screens the banner is split into two columns. */
+@media (min-width: 760px) {
+  .hero {
+    grid-template-columns: 1.2fr 1fr;
+    padding: 56px;
+  }
+}
+
+/* Banner title ('Big Sale'). */
+.hero h1 {
+  font-size: clamp(2.4rem, 7vw, 4.4rem);
+}
+
+/* Banner offer text ('Up to 70% off'). */
+.hero .off {
+  color: var(--gold2);
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  font-weight: 800;
+  font-family: 'Fraunces', serif;
+}
+
+/* Big emoji picture inside the banner. */
+.hero .big {
+  font-size: 9rem;
+  text-align: center;
+  filter: drop-shadow(0 12px 24px #000a);
+}
+
+/* Small boxes (free shipping, returns...), 2 per row on phones. */
+.perks {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-bottom: 28px;
+}
+
+/* 4 per row on wider screens. */
+@media (min-width: 760px) {
+  .perks {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* One perk box. */
+.perk {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  font-weight: 600;
+  font-size: .92rem;
+}
+
+/* Section heading row: title on the left, 'View all' on the right. */
+.sec {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin: 30px 0 14px;
+}
+
+/* Section title size. */
+.sec h2 {
+  font-size: 1.5rem;
+}
+
+/* 'View all' link style. */
+.sec a {
+  color: var(--gold);
+  font-weight: 600;
+  font-size: .9rem;
+}
+
+/* Category tile. */
+.cat {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px 8px;
+  text-align: center;
+  font-size: .88rem;
+  font-weight: 600;
+  transition: border-color .15s;
+}
+
+/* Gold border when the mouse is over a category tile. */
+.cat:hover {
+  border-color: var(--gold2);
+}
+
+/* Emoji icon inside a category tile. */
+.cat .ic {
+  font-size: 2.2rem;
+  display: block;
+  margin-bottom: 4px;
+}

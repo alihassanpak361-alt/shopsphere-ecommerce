@@ -1,0 +1,84 @@
+/* ============================================================
+   CUSTOMER DASHBOARD - sidebar, avatar, stat boxes
+   ============================================================ */
+
+/* Dashboard layout. One column on phones. */
+.dash {
+  display: grid;
+  gap: 22px;
+  margin: 22px auto;
+}
+
+/* On wider screens: sidebar (220px) on the left. */
+@media (min-width: 860px) {
+  .dash {
+    grid-template-columns: 220px 1fr;
+  }
+}
+
+/* Dark sidebar. */
+.side {
+  background: var(--dark);
+  color: #f4eddc;
+  border-radius: 14px;
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  align-self: start;
+}
+
+/* Sidebar links. */
+.side a {
+  padding: 9px 12px;
+  border-radius: 8px;
+}
+
+/* Active or hovered sidebar link. */
+.side a.on,
+.side a:hover {
+  background: #2b2315;
+}
+
+/* Small email text in the sidebar. */
+.side small {
+  color: #a79c86;
+  margin-bottom: 8px;
+}
+
+/* Round avatar picture. */
+.av {
+  font-size: 2.6rem;
+  background: #2b2315;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+/* Stat box (Total orders, Wishlist...). */
+.stat {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px;
+  text-align: center;
+}
+
+/* Emoji line in a stat box. */
+.stat span {
+  font-size: 1.4rem;
+  display: block;
+}
+
+/* Big number in a stat box. */
+.stat b {
+  font-size: 1.4rem;
+  display: block;
+}
+
+/* Small label in a stat box. */
+.stat small {
+  color: var(--mute);
+}

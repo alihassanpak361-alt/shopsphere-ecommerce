@@ -1,0 +1,39 @@
+/* ============================================================
+   BUTTONS - .btn and its variations
+   ============================================================ */
+
+/* Main button: gold background, white text. */
+.btn {
+  display: inline-block;
+  border: 0;
+  border-radius: 10px;
+  padding: 11px 20px;
+  font-weight: 700;
+  background: var(--gold);
+  color: #fff;
+}
+
+/* Button gets darker when the mouse is over it. */
+.btn:hover {
+  background: #9a6f09;
+}
+
+/* Dark version of the button. */
+.btn.alt {
+  background: var(--dark);
+  color: #fff;
+}
+
+/* Outline version (no fill, thin border). */
+.btn.out {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+}
+
+/* Full width button. */
+.btn.block {
+  display: block;
+  width: 100%;
+  text-align: center;
+}

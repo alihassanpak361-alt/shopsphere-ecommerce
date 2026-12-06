@@ -1,0 +1,46 @@
+/* ============================================================
+   LAYOUT - container and grid columns
+   ============================================================ */
+
+/* Centers the page content and limits its width. */
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+/* Base grid. Add .c2 / .c3 / .c4 to choose the number of columns. */
+.row {
+  display: grid;
+  gap: 16px;
+}
+
+/* 2 columns. */
+.c2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+/* 3 columns. */
+.c3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+/* 4 columns. */
+.c4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* On wider screens (760px+): .c4m gets 4 columns and .c6 gets 6 columns. */
+@media (min-width: 760px) {
+  .c4m {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .c6 {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+/* NOTE: this comes after the rule above, so .c6 stays at 3 columns (same as the old code). */
+.c6 {
+  grid-template-columns: repeat(3, 1fr);
+}

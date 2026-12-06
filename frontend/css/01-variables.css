@@ -1,0 +1,37 @@
+/* ============================================================
+   VARIABLES - colors and basic settings used all over the site
+   ============================================================ */
+
+/* Colors. Change a value here and it changes on the whole site. */
+:root {
+  --bg: #faf7f0;
+  --card: #fff;
+  --ink: #1c1812;
+  --mute: #6f675a;
+  --line: #e8e0cf;
+  --gold: #b8860b;
+  --gold2: #d9a521;
+  --dark: #17130c;
+  --ok: #1e8a4c;
+  color-scheme: light;
+}
+
+/* Dark mode: when the phone/computer is in dark mode, use these darker colors. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #14110b;
+    --card: #1f1a11;
+    --ink: #f4eddc;
+    --mute: #a79c86;
+    --line: #33291a;
+    --dark: #0c0a06;
+    color-scheme: dark;
+  }
+}
+
+/* Keeps content away from the phone notch and bottom bar. */
+:root {
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}

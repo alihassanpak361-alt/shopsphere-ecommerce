@@ -1,0 +1,50 @@
+/* ============================================================
+   CHECKOUT STEPS - the 1-2-3 progress bar
+   ============================================================ */
+
+/* Row of 3 steps (Shipping, Payment, Review). */
+.steps {
+  display: flex;
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 22px 0;
+}
+
+/* One step. */
+.steps li {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--mute);
+  font-weight: 600;
+  border-bottom: 3px solid var(--line);
+  padding-bottom: 8px;
+}
+
+/* The round number of a step. */
+.steps li b {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--line);
+  color: var(--ink);
+  display: grid;
+  place-items: center;
+  font-size: .85rem;
+}
+
+/* Current or finished step: dark text and gold line. */
+.steps li.cur,
+.steps li.done {
+  color: var(--ink);
+  border-color: var(--gold2);
+}
+
+/* Current or finished step: gold circle. */
+.steps li.cur b,
+.steps li.done b {
+  background: var(--gold2);
+  color: #000;
+}

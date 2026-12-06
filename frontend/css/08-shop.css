@@ -1,0 +1,70 @@
+/* ============================================================
+   SHOP PAGE - filters on the left, product list on the right
+   ============================================================ */
+
+/* Shop page layout. One column on phones. */
+.shop {
+  display: grid;
+  gap: 22px;
+  margin: 22px 0;
+}
+
+/* On wider screens: filters (230px) on the left, products on the right. */
+@media (min-width: 860px) {
+  .shop {
+    grid-template-columns: 230px 1fr;
+  }
+}
+
+/* White filter box. */
+.filters {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 16px;
+  align-self: start;
+}
+
+/* Filter headings (Search, Category, Brands...). */
+.filters h3 {
+  font-size: 1rem;
+  margin: 10px 0 6px;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Each checkbox line in the filters. */
+.filters label {
+  display: flex;
+  gap: 8px;
+  font-size: .9rem;
+  padding: 3px 0;
+  align-items: center;
+}
+
+/* Bar above the products ('10 products' and sort box). */
+.tools {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+/* Look of dropdowns and number inputs. */
+select,
+input[type=number] {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font: inherit;
+}
+
+/* Breadcrumb line (Home / Shop / Product). */
+.crumb {
+  color: var(--mute);
+  font-size: .88rem;
+  margin: 18px 0 6px;
+}
